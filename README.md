@@ -3,6 +3,13 @@
 
 A responsive payment gateway application built using React.js that simulates online card payments with real-time validation, payment status handling, retry functionality, and transaction history.
 
+
+## Live Demo
+
+[Open DScribe Payment Gateway]
+(https://dscribe-payment-gateway.vercel.app/)
+
+
 ## Features
 
 - Cardholder name, card number, expiry date, CVV, and amount validation.
