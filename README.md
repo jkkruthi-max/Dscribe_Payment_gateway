@@ -6,8 +6,7 @@ A responsive payment gateway application built using React.js that simulates onl
 
 ## Live Demo
 
-[Open DScribe Payment Gateway]
-(https://dscribe-payment-gateway.vercel.app/)
+[Open DScribe Payment Gateway](https://dscribe-payment-gateway.vercel.app/)
 
 
 ## Features
@@ -135,7 +134,6 @@ Developed as part of the DScribe React.js Developer Intern assignment.
 
 ### 5. Timeout Payment
 ![Payment timeout](screenshots/Timeout-screen.png)
-
 
 ### 6. Mobile Responsive View
 ![Mobile View](screenshots/Mobile-view.png)
