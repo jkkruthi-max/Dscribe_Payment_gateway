@@ -1,4 +1,5 @@
 
+import { useEffect, useRef } from "react";
 import { CheckCircle, XCircle, Clock, LoaderCircle } from "lucide-react";
 
 function StatusScreen({
@@ -9,6 +10,14 @@ function StatusScreen({
   onRetry,
   onNewPayment,
 }) {
+  const headingRef = useRef(null);
+
+  useEffect(() => {
+    if (status !== "Idle") {
+      headingRef.current?.focus();
+    }
+  }, [status]);
+
   if (status === "Idle") return null;
 
   const statusConfig = {
@@ -42,7 +51,9 @@ function StatusScreen({
     <div className="status-screen" role="status" aria-live="polite">
       <div className="status-icon">{config.icon}</div>
 
-      <h2>{config.title}</h2>
+      <h2 ref={headingRef} tabIndex={-1}>
+        {config.title}
+      </h2>
 
       <p>{config.description}</p>
 
